@@ -1,3 +1,7 @@
+# Dashboard de Pronóstico de Energía
+# Autor: Jhon Pineda
+# Fecha: Enero 2026
+
 import dash
 from dash import dcc
 from dash import html
