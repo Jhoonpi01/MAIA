@@ -1,6 +1,7 @@
 # Dashboard de Pronóstico de Energía
 # Autor: Jhon Pineda
 # Fecha: Enero 2026
+# Cambio de sincronización para taller
 
 import dash
 from dash import dcc
