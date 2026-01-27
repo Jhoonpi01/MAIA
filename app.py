@@ -3,6 +3,8 @@
 # Fecha: Enero 2026
 # Cambio de sincronización para taller
 
+#cambio Josse Restrepo
+
 import dash
 from dash import dcc
 from dash import html
