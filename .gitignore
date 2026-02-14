@@ -1,0 +1,8 @@
+# Ignorar llaves SSH
+KEY/
+*.pem
+
+# Ignorar archivos de Python
+__pycache__/
+*.pyc
+.venv/
